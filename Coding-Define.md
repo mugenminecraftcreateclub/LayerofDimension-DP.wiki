@@ -10,3 +10,9 @@ score_holderは先頭に`$`をつける
 $Base:原則として弄らない    
 $ADD:原則として加減処理のみを入れる    
 $MUL:原則として乗除処理のみを入れる    
+
+Status List    
+|object|description|
+|:--:|:--:|
+|MaxHP|最大HP|
+
