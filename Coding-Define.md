@@ -17,5 +17,3 @@ Status List
 |:--:|:--:|
 |MaxHP|最大HP|
 
-軽量化メモ
-対象を複数取るfunctionを実行する際は、なるべくasを使わず、if entityのみで判別する。
