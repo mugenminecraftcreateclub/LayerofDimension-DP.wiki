@@ -7,7 +7,7 @@ score_holderは先頭に`$`をつける
 `X = ($Default + $ADD) * $AddMul * $MUL`
 で行うこと。
 
-$Default:原則として弄らない     
+$Default:_defineのみで弄る     
 $ADD:原則として、加減処理のみを入れる    
 $AddMul:原則として、和の積の処理のみを入れる   
 $MUL:原則として、乗除同士の処理のみを入れる    
