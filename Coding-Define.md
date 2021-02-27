@@ -4,7 +4,7 @@ object,tag,scoreholder,CustomNBT,team,storage_path:PascalCase,UPPERCASE(四文�
 score_holderは先頭に`$`をつける    
 # Status Calculation Define
 ステータスに対する全ての計算式は原則として    
-`X = ($Default + $ADD) * $AddMul * $MUL / $DIV
+`X = ($Default + $ADD) * $AddMul * $MUL / $AddDiv * $DIV
 で行うこと。
 
 $Default:_defineのみで弄る     
