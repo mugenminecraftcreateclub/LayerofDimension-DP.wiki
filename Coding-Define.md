@@ -1,5 +1,5 @@
 # Name Define
-フォルダ,ファイル名,storage_name:snake_case    
+ファイル名,storage_name:snake_case    
 object,tag,scoreholder,CustomNBT,team,storage_path:PascalCase,UPPERCASE(四文字以下)    
 score_holderは先頭に`$`をつける    
 # Status Calculation Define
