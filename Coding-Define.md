@@ -1,6 +1,6 @@
 # Name Define
-フォルダ,ファイル名:snake_case    
-object,tag,scoreholder,CustomNBT,team,storage:PascalCase,UPPERCASE(四文字以下)    
+フォルダ,ファイル名,storage_name:snake_case    
+object,tag,scoreholder,CustomNBT,team,storage_path:PascalCase,UPPERCASE(四文字以下)    
 score_holderは先頭に`$`をつける    
 # Status Calculation Define
 ステータスに対する全ての計算式は原則として    
